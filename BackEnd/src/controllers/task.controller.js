@@ -16,6 +16,7 @@ export const getTask = async (req, res) => {
 export const createTask = async (req, res) => {
     try {
         const { title } = req.body
+        
         const task = new Task({ title })
 
         const newTask = await task.save()
